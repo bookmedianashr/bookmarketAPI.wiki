@@ -13,8 +13,12 @@ Ishni tezlatish maqsaqida screenshot qilib keraman
 
 ### Request
 
-![request params](https://ibb.co/Stm8Fpp)
+![link](https://ibb.co/Stm8Fpp)
+
+https://ibb.co/Stm8Fpp
 
 ### Response
 
-![](https://ibb.co/rk9ddMJ)
+![link](https://ibb.co/rk9ddMJ)
+
+https://ibb.co/rk9ddMJ
