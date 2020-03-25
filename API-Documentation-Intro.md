@@ -3,7 +3,7 @@
 ## Info
 Bu bookmarket uchun tayyorlangan api. Hamma apida www.domain.uz tashlab ketiladi. Eng birinchi avrorizatsiyadan o'tqazish kerak device ni. So'ng sistema sizga <b>token</b> beradi qolgan so'rovlar shu <b>token</b> orqali amalga oshiriladi (agar token bermasangiz sistema 403 javob qaytaradi). 
 
-## Public params all request
+## Public All Request
 <table>
 <tr>
 <td valign="top"><b>lang</b></td>
@@ -16,6 +16,23 @@ Bu bookmarket uchun tayyorlangan api. Hamma apida www.domain.uz tashlab ketiladi
 <tr>
 <td valign="top"><b>limit</b></td>
 <td>(<i>int</i>) <b>default: 15</b>  -  Agar qaytarilyapkan javob list ko'rinishida bo'ladigan bo'lsa, shu sahifa uchun nechta qaytarishini anglatadi</td>
+</tr>
+</table>
+
+## Public All Response
+### Hamma response bir xil strukturada bo'ladi
+<table>
+<tr>
+<td valign="top"><b>success</b></td>
+<td>(<i>boolean</i>) -  Agar muofaqiyatli bo'lsa <b>true</b> qaytadi, aks holda <b>false</b> qaytadi</td>
+</tr>
+<tr>
+<td valign="top"><b>data</b></td>
+<td>(<i>array</i>) -  Hamma javoblar shu <b>data</b> ichida keladi, Agar response muofaqiyatsiz bo'ladigan bo'lsa yoki <b>ma'lumot yo'q</b> bo'lsa u holda <b>[]</b> bo'sh array qaytadi va <b>data</b>ni ichida <b>error</b> degan obyekt keladi va u <i>string</i> bo'ladi</td>
+</tr>
+<tr>
+<td valign="top"><b>message</b></td>
+<td>(<i>string</i>)  -  Response muofaqiyatli yoki yo'qligini bildirish uchun umumiy habar</td>
 </tr>
 </table>
 
