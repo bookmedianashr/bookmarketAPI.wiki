@@ -4,5 +4,4 @@ Eng avval shu request orqali **token** olinadi va shu token orqali bez avtorizat
 ## Resource URL
 http://domain.uz/api/v1/device/register
 
-## O'zharish bor ))
-
+## Davomi bor ))
