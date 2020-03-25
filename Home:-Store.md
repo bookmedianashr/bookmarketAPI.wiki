@@ -12,7 +12,7 @@ Ishni tezlatish maqsaqida screenshot qilib keraman
 ```
 
 ### Request
-https://ibb.co/Stm8Fpp
+[image](https://ibb.co/Stm8Fpp)
 
 ### Response
-https://ibb.co/rk9ddMJ
+[image](https://ibb.co/rk9ddMJ)
