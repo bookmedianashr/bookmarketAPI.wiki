@@ -1,4 +1,4 @@
-# Welcome to the bookmarketAPI wiki!
+# API Documentation
 
 ## Info
 Bu bookmarket uchun tayyorlangan api. Hamma apida www.domain.uz tashlab ketiladi. Eng birinchi avrorizatsiyadan o'tqazish kerak device ni. So'ng sistema sizga <b>token<b> beradi qolgan so'rovlar shu token orqali amalga oshiriladi (agar token bermasangiz sistema 403 javob qaytaradi). 
