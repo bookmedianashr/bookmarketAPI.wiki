@@ -39,8 +39,9 @@ Bu bookmarket uchun tayyorlangan api. Hamma apida www.domain.uz tashlab ketiladi
 
 ## Methods
 ### Device Authentication
-* [[/api/v1/device/register]] - Device ni to'yhatdan o'tqazish
+* [[/api/v1/device/register]] - Device ni to'yhatdan o'tqazish yoki o'zgartirish
 * [[/api/v1/device/check]] - Ro'yhatdan o'tgan device ni tekshirish
+* [[/api/v1/device/delete]] - Ne aktive qilish uchun
 
 ### Languages
 * [[/api/v1/device/languages]] - Sistemadagi tillar yo'yhatini olish
