@@ -4,7 +4,7 @@ Device ni ro'yhatdan o'tgan bo'lsa uni not active qilish uchun ishlatiladi va re
 ## Resource URL
 https://domain.uz/api/v1/device/delete
 
-## Method: POST
+## Method: DELETE
 
 ## Request params
 <table>
