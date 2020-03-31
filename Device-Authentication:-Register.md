@@ -31,6 +31,10 @@ https://domain.uz/api/v1/device/register
 <td valign="top"><b>uuid</b></td>
 <td>(<i>string</i>)  -  Appni unique ID si </td>
 </tr>
+<tr>
+<td valign="top"><b>device_id</b></td>
+<td>(<i>string</i>)  -  agar 2 marta jo'natilyapkan bo'lsa, buni qo'shib bersangiz device info ni update qiladi </td>
+</tr>
 </table>
 
 ## Response: data
@@ -42,5 +46,9 @@ https://domain.uz/api/v1/device/register
 <tr>
 <td valign="top"><b>name</b></td>
 <td>(<i>string</i>)  -  tasdiqlash ma'nosida nomi qaytarilyapti</td>
+</tr>
+<tr>
+<td valign="top"><b>device_id</b></td>
+<td>(<i>string</i>)  -  device ID qaytarilyapti qayta register qilganda update qilish uchun</td>
 </tr>
 </table>
