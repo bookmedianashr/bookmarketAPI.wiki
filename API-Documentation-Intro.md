@@ -59,3 +59,6 @@ Bu bookmarket uchun tayyorlangan api. Hamma apida www.domain.uz tashlab ketiladi
 ### Author
 * [[/api/v1/author/author_list]] - Authorlar ro'yhatini olish
 * [[/api/v1/author/author_info]] - Ma'lum author bo'yicha malumot olish
+
+### User Authentication
+* [[/api/v1/auth]] - firebase dan ro'yhatdan o'tgan userni, serverga ham saqlab qo'yish
