@@ -29,7 +29,7 @@ https://domain.uz/api/v1/auth
 </tr>
 
 <tr>
-<td valign="top"><b>access_token/b></td>
+<td valign="top"><b>access_token</b></td>
 <td>(<i>string</i>)  -  Auth dan o'tgalinini tasdiqlash uchun, token, qolgan request lar shu orqali ishlaydi</td>
 </tr>
 </table>
