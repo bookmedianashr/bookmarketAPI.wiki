@@ -62,3 +62,8 @@ Bu bookmarket uchun tayyorlangan api. Hamma apida www.domain.uz tashlab ketiladi
 
 ### User Authentication
 * [[/api/v1/auth]] - firebase dan ro'yhatdan o'tgan userni, serverga ham saqlab qo'yish
+
+### Wishlist
+* [[/api/v1/wishlist]] - wishlist ro'yhati
+* [[/api/v1/wishlist/add]] - wishlist ga qo'shish
+* [[/api/v1/wishlist/delete]] - wishlist dan o'chirish
