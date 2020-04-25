@@ -67,3 +67,10 @@ Bu bookmarket uchun tayyorlangan api. Hamma apida www.domain.uz tashlab ketiladi
 * [[/api/v1/wishlist]] - wishlist ro'yhati
 * [[/api/v1/wishlist/add]] - wishlist ga qo'shish
 * [[/api/v1/wishlist/delete]] - wishlist dan o'chirish
+
+
+### Comment
+* [[/api/v1/comment/list]] - bironta object ni ichidagi birinchi list commentni olish (hozirda: P-Product, C-Category, A-Author larga komment qoldirsa bo'ladi)
+* [[/api/v1/comment/replies]] - Listdagi comment larga reply yozilgan bo'lsa shu ro'yxatni olish
+* [[/api/v1/comment/add]] - comment qo'shish
+* [[/api/v1/comment/delete]] - comment ni o'chirish, agar reply yozilmagan bo'lsa DB dan o'chib ketadi, agar bironta bo'lsa ham aktiv comment yozilgan bo'lsa text ni o'zi o'chadi
